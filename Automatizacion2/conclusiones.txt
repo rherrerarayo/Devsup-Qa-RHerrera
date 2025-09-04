@@ -1,0 +1,11 @@
+Automatización E2E con Selenium webdriver
+
+flujo probado: flujo de compra en https://www.saucedemo.com/
+
+## Funcionalidades Automatizadas
+- login con credenciales validas
+- Agregar 2 productos al carrito
+- Visualizar carrito
+- Completar formulario check out
+- Finalizar la compra hasta la confirmacion "Thank you for your order"
+
